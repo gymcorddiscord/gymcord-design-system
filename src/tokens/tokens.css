@@ -1,0 +1,108 @@
+/**
+ * Gymcord Fantasy design tokens.
+ */
+:root {
+  /* Font */
+  --font-family: 'M PLUS 1p', Arial, Helvetica, sans-serif;
+
+  /* Type scale */
+  --font-size-h1: 32px;
+  --font-size-h2: 24px;
+  --font-size-h3: 18px;
+  --font-size-body: 14px;
+  --font-size-caption: 12px;
+  --line-height-heading: 1.25;
+  --line-height-body: 1.5;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* Surfaces — near-black cool violet, bg-0 darkest to bg-3 lightest */
+  --bg-0: #0a0a13;
+  --bg-1: #131320;
+  --bg-2: #1c1c2e;
+  --bg-3: #27273d;
+
+  /* Text */
+  --text-primary: #f5f5fa;
+  --text-secondary: #a3a3bf;
+  --text-tertiary: #6e6e8f;
+
+  /* Border */
+  --border-subtle: #2a2a42;
+  --border-default: #35354f;
+
+  /* Brand */
+  --brand-primary: #22d3ee;
+  --brand-primary-hover: #06b6d4;
+  --brand-secondary: #8b5cf6;
+  --brand-secondary-hover: #7c3aed;
+
+  /* Fixed dark foreground for text/icons sitting on a brand or spectrum
+     fill (buttons, checkboxes, selected pills, discipline tags) — those
+     fills stay bright/saturated in both themes, so this stays constant
+     rather than following --bg-0's light/dark flip. */
+  --on-brand-fg: #0a0a13;
+
+  /* Spectrum — used for discipline tags, data viz, prismatic gradients */
+  --spectrum-orange: #fb923c;
+  --spectrum-yellow: #fbbf24;
+  --spectrum-green: #34d399;
+  --spectrum-teal: #2dd4bf;
+  --spectrum-blue: #3b82f6;
+  --spectrum-violet: #8b5cf6;
+  --spectrum-gradient: linear-gradient(
+    100deg,
+    var(--spectrum-orange) 0%,
+    var(--spectrum-yellow) 20%,
+    var(--spectrum-green) 40%,
+    var(--spectrum-teal) 60%,
+    var(--spectrum-blue) 80%,
+    var(--spectrum-violet) 100%
+  );
+
+  /* Semantic — red is reserved exclusively for long-term injury, never generic error */
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #fb923c;
+  --info: #3b82f6;
+  --injury-long-term: #ef4444;
+
+  /* Rank tiers */
+  --tier-bronze: #cd7f32;
+  --tier-silver: #c0c6d1;
+  --tier-gold: #f5c542;
+  --tier-prismatic: var(--spectrum-gradient);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Light theme — surfaces, text, and borders invert; brand/spectrum/semantic
+   colors stay the same across both themes (they're saturated enough to read
+   on light or dark surfaces, and staying constant keeps chart/badge colors
+   comparable regardless of theme). Toggled via data-theme="light" on
+   <html>, same attribute+value the app's own tokens already key off. */
+[data-theme='light'] {
+  --bg-0: #f8f9fc;
+  --bg-1: #ffffff;
+  --bg-2: #f3f4f6;
+  --bg-3: #e5e7eb;
+
+  --text-primary: #1f2937;
+  --text-secondary: #52525b;
+  --text-tertiary: #6b7280;
+
+  --border-subtle: #eef0f3;
+  --border-default: #e2e4e9;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.1);
+}

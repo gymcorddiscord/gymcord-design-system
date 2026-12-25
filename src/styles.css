@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap');
+@import './tokens/tokens.css';
+@import './components/Typography/Typography.css';
+@import './components/Button/Button.css';
+@import './components/Dropdown/Dropdown.css';
+@import './components/SegmentedToggle/SegmentedToggle.css';
+@import './components/AppHeader/AppHeader.css';
+@import './components/LoggedOutHeader/LoggedOutHeader.css';
+@import './components/AthleteTable/AthleteTable.css';
+@import './components/badges/badges.css';
+@import './components/Footer/Footer.css';
+@import './components/FeedbackButton/FeedbackButton.css';
+@import './components/LoadingIndicator/LoadingIndicator.css';
+@import './components/Checkbox/Checkbox.css';
+@import './components/TextField/TextField.css';
+@import './components/SearchBar/SearchBar.css';
+@import './components/ActionButton/ActionButton.css';
+@import './components/Card/Card.css';
+@import './components/Tooltip/Tooltip.css';
+@import './components/DateTimePicker/DateTimePicker.css';
+@import './components/SignInWithDiscordButton/SignInWithDiscordButton.css';
+@import './components/ThemeToggle/ThemeToggle.css';
+@import './components/Dialog/Dialog.css';
+
+body {
+  font-family: var(--font-family);
+  background: var(--bg-0);
+  color: var(--text-primary);
+}

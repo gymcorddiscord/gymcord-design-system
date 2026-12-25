@@ -1,0 +1,30 @@
+.gds-feedback-fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: var(--brand-secondary);
+  color: var(--text-primary);
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+}
+.gds-feedback-fab:hover {
+  background: var(--brand-secondary-hover);
+}
+
+.gds-feedback-modal__note {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin: 0;
+}
+.gds-feedback-modal__error {
+  color: var(--danger);
+  font-size: 13px;
+  margin: 0;
+}
