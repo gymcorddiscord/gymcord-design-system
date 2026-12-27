@@ -10,7 +10,7 @@ export const LOADING_PHRASES = [
   'Gripping up',
   'Checking the springboard',
   'Transferring to Clemson',
-  'Making the conversation about Michigan',
+  'Making the conversation about my favorite team',
   'Admiring Jay Clark',
   'Streaming UCLA floor',
   'Accidentally swearing',
